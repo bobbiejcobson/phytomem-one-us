@@ -23,4 +23,4 @@ User-agent: Google-Extended
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://phytomem-one-us.vercel.app/sitemap.xml
+Sitemap: https://phytomem-one-us-us.vercel.app/sitemap.xml
