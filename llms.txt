@@ -14,17 +14,17 @@
 - Retailer: BuyGoods
 
 ## Main pages
-- [Home](https://phytomem-one-us.vercel.app/): overview and product information
-- [Ingredients](https://phytomem-one-us.vercel.app/#ingredients): published ingredients and amounts
-- [Comparison](https://phytomem-one-us.vercel.app/#comparison): how to compare it with other supplements
-- [Pricing](https://phytomem-one-us.vercel.app/#pricing): package options
-- [FAQ](https://phytomem-one-us.vercel.app/#faq): 10 questions
-- [Sources](https://phytomem-one-us.vercel.app/#sources): educational resources
+- [Home](https://phytomem-one-us-us.vercel.app/): overview and product information
+- [Ingredients](https://phytomem-one-us-us.vercel.app/#ingredients): published ingredients and amounts
+- [Comparison](https://phytomem-one-us-us.vercel.app/#comparison): how to compare it with other supplements
+- [Pricing](https://phytomem-one-us-us.vercel.app/#pricing): package options
+- [FAQ](https://phytomem-one-us-us.vercel.app/#faq): 10 questions
+- [Sources](https://phytomem-one-us-us.vercel.app/#sources): educational resources
 
 ## Legal
-- [Privacy Policy](https://phytomem-one-us.vercel.app/privacy-policy/)
-- [Terms of Use](https://phytomem-one-us.vercel.app/terms-of-use/)
-- [FDA Disclaimer](https://phytomem-one-us.vercel.app/fda-disclaimer/)
-- [Affiliate Disclosure](https://phytomem-one-us.vercel.app/affiliate-disclosure/)
-- [Shipping Policy](https://phytomem-one-us.vercel.app/shipping-policy/)
-- [Refund Policy](https://phytomem-one-us.vercel.app/refund-policy/)
+- [Privacy Policy](https://phytomem-one-us-us.vercel.app/privacy-policy/)
+- [Terms of Use](https://phytomem-one-us-us.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://phytomem-one-us-us.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://phytomem-one-us-us.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://phytomem-one-us-us.vercel.app/shipping-policy/)
+- [Refund Policy](https://phytomem-one-us-us.vercel.app/refund-policy/)
